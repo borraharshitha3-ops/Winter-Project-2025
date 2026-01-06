@@ -19,23 +19,8 @@ The project allows users to manage student records through simple console-based 
 
 ---
 
-## 📂 Project Structure
-
----
-
-## ▶ How to Run the Project
-1. Clone this repository
-2. Open terminal in the project folder
-3. Run the command:
-
-4. Follow the on-screen menu options
-
----
-
 ## 👨‍💻 Author
-**Chaitanya Teja**
+**Harshitha Reddy**
 
 ---
 
-## ✅ Project Status
-Completed ✔️
